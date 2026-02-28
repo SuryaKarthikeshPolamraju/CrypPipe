@@ -1,4 +1,0 @@
-order_id,customer,amount,order_date
-1,Alice,100.0,2024-01-01
-2,Bob,0.0,2024-01-01
-4,Alice,150.0,2024-01-02
