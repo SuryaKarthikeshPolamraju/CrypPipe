@@ -22,7 +22,7 @@ def extract_crypto(**kwargs):
     ti = kwargs["ti"]
     ti.xcom_push(key="crypto_data", value=data)
 
-# ---------- LOAD ----------
+# ---------- Latest Data LOAD ----------
 def load_crypto(**kwargs):
     ti = kwargs["ti"]
     data = ti.xcom_pull(
@@ -59,6 +59,42 @@ def load_crypto(**kwargs):
                 "low_24h": i["low_24h"],
             })
 
+
+# ---------- Historical Data LOAD ----------
+def load_history(**kwargs):
+    ti = kwargs["ti"]
+    data = ti.xcom_pull(
+        key="crypto_data",
+        task_ids="extract"
+    )
+    
+    engine = create_engine(
+        "postgresql+psycopg2://airflow:airflow@postgres/airflow"
+    )
+    
+    insert_query = text("""
+    INSERT INTO crypto.crypto_market_history
+    (id, symbol, name, current_price, total_volume, high_24h, low_24h)
+    VALUES
+    (:id, :symbol, :name, :current_price, :total_volume, :high_24h, :low_24h)
+""")
+
+    with engine.begin() as connection:
+        for i in data:
+            connection.execute(insert_query, {
+                "id": i["id"],
+                "symbol": i["symbol"],
+                "name": i["name"],
+                "current_price": i["current_price"],
+                "total_volume": i["total_volume"],
+                "high_24h": i["high_24h"],
+                "low_24h": i["low_24h"],
+            })
+
+
+
+
+
 # ---------- DAG ----------
 default_args = {
     "retries": 3,
@@ -79,11 +115,15 @@ with DAG(
         python_callable=extract_crypto
     )
 
-    
+    update_history = PythonOperator(
+        task_id="update_history",
+        python_callable=load_history
+    )
 
-    load = PythonOperator(
-        task_id="load",
+    latest_load = PythonOperator(
+        task_id="latest_load",
         python_callable=load_crypto
     )
 
-    extract >> load
+    extract >> latest_load >> update_history
+
