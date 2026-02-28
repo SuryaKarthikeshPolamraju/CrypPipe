@@ -2,7 +2,7 @@
 logs/
 
 # Python cache
-__pycache__/
+dags/__pycache__/
 *.pyc
 
 # Local data
