@@ -1,0 +1,18 @@
+[2026-01-24T05:14:16.271+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-24T05:14:16.322+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_pipeline.load manual__2026-01-24T05:14:03.194332+00:00 [queued]>
+[2026-01-24T05:14:16.335+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_pipeline.load manual__2026-01-24T05:14:03.194332+00:00 [queued]>
+[2026-01-24T05:14:16.336+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 4
+[2026-01-24T05:14:16.356+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): load> on 2026-01-24 05:14:03.194332+00:00
+[2026-01-24T05:14:16.372+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'crypto_pipeline', 'load', 'manual__2026-01-24T05:14:03.194332+00:00', '--job-id', '847', '--raw', '--subdir', 'DAGS_FOLDER/crypto_pipeline.py', '--cfg-path', '/tmp/tmpqkhl6o_2']
+[2026-01-24T05:14:16.376+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=245) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-01-24T05:14:16.377+0000] {standard_task_runner.py:91} INFO - Job 847: Subtask load
+[2026-01-24T05:14:16.378+0000] {standard_task_runner.py:64} INFO - Started process 247 to run task
+[2026-01-24T05:14:16.471+0000] {task_command.py:426} INFO - Running <TaskInstance: crypto_pipeline.load manual__2026-01-24T05:14:03.194332+00:00 [running]> on host 8d27f9608b46
+[2026-01-24T05:14:16.606+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='crypto_pipeline' AIRFLOW_CTX_TASK_ID='load' AIRFLOW_CTX_EXECUTION_DATE='2026-01-24T05:14:03.194332+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-24T05:14:03.194332+00:00'
+[2026-01-24T05:14:16.608+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-24T05:14:16.938+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-01-24T05:14:16.940+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-24T05:14:16.957+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=crypto_pipeline, task_id=load, run_id=manual__2026-01-24T05:14:03.194332+00:00, execution_date=20260124T051403, start_date=20260124T051416, end_date=20260124T051416
+[2026-01-24T05:14:16.997+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-24T05:14:17.022+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-24T05:14:17.025+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
