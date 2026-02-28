@@ -1,6 +1,7 @@
 from airflow import DAG
 from airflow.operators.python import PythonOperator
 from datetime import datetime, timedelta
+from opentelemetry import context
 import requests
 import pandas as pd
 from sqlalchemy import create_engine
@@ -15,12 +16,19 @@ def extract_crypto():
     }
     response = requests.get(url, params=params)
     response.raise_for_status()
-    global data
+    
     data = response.json()
+
+    context["ti"].xcom_push(key="crypto_data", value=data)
 
 
 # ---------- LOAD ----------
 def load_crypto():
+    data = context["ti"].xcom_pull(
+        key="crypto_data",
+        task_ids="extract"
+    )
+    
     engine = create_engine(
         "postgresql+psycopg2://airflow:airflow@postgres/airflow"
     )
