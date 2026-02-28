@@ -1,0 +1,81 @@
+[2026-02-28T06:37:54.399+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:37:54.405+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:37:54.413+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:37:54.412+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:38:05.408+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:38:06.799+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:06.797+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:crypto_pipeline
+[2026-02-28T06:38:07.565+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.564+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:crypto_pipeline
+[2026-02-28T06:38:07.625+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.624+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:crypto_pipeline
+[2026-02-28T06:38:07.643+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.641+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:38:07.745+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.743+0000] {dag.py:3111} INFO - Creating ORM DAG for crypto_pipeline
+[2026-02-28T06:38:07.848+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.848+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:37:00+00:00, run_after=2026-02-28 06:38:00+00:00
+[2026-02-28T06:38:08.049+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 13.679 seconds
+[2026-02-28T06:38:39.654+0000] {processor.py:161} INFO - Started process (PID=179) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:38:39.666+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:38:39.685+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:39.683+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:38:42.856+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:38:43.083+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:43.082+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:38:43.284+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:43.283+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:37:00+00:00, run_after=2026-02-28 06:38:00+00:00
+[2026-02-28T06:38:43.437+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 3.903 seconds
+[2026-02-28T06:39:15.921+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:39:15.950+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:39:15.966+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:15.964+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:39:21.323+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:39:21.621+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:21.619+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:39:21.837+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:21.837+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:38:00+00:00, run_after=2026-02-28 06:39:00+00:00
+[2026-02-28T06:39:21.980+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 6.093 seconds
+[2026-02-28T06:39:53.229+0000] {processor.py:161} INFO - Started process (PID=203) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:39:53.237+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:39:53.268+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:53.267+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:39:56.862+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:39:57.071+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:57.059+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:39:57.265+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:57.265+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:38:00+00:00, run_after=2026-02-28 06:39:00+00:00
+[2026-02-28T06:39:57.415+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 4.253 seconds
+[2026-02-28T06:40:28.787+0000] {processor.py:161} INFO - Started process (PID=216) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:40:28.803+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:40:28.842+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:40:28.841+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:40:32.497+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:40:32.697+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:40:32.695+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:40:32.918+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:40:32.917+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:39:00+00:00, run_after=2026-02-28 06:40:00+00:00
+[2026-02-28T06:40:33.104+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 4.369 seconds
+[2026-02-28T06:41:04.310+0000] {processor.py:161} INFO - Started process (PID=228) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:41:04.324+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:41:04.365+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:04.362+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:41:07.194+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:41:07.404+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:07.394+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:41:07.574+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:07.574+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:40:00+00:00, run_after=2026-02-28 06:41:00+00:00
+[2026-02-28T06:41:07.736+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 3.497 seconds
+[2026-02-28T06:41:38.297+0000] {processor.py:161} INFO - Started process (PID=240) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:41:38.317+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:41:38.357+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:38.356+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:41:40.768+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:41:40.988+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:40.986+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:41:44.964+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:44.963+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:40:00+00:00, run_after=2026-02-28 06:41:00+00:00
+[2026-02-28T06:41:45.128+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 6.893 seconds
+[2026-02-28T06:42:15.700+0000] {processor.py:161} INFO - Started process (PID=251) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:42:15.706+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:42:15.718+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:15.717+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:42:17.777+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:42:17.979+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:17.978+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:42:18.169+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:18.169+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:41:00+00:00, run_after=2026-02-28 06:42:00+00:00
+[2026-02-28T06:42:18.291+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 2.637 seconds
+[2026-02-28T06:42:49.418+0000] {processor.py:161} INFO - Started process (PID=264) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:42:49.422+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:42:49.435+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:49.434+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:42:50.711+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:42:50.791+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:50.790+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:42:50.860+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:50.859+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:41:00+00:00, run_after=2026-02-28 06:42:00+00:00
+[2026-02-28T06:42:50.973+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 1.597 seconds
+[2026-02-28T06:43:22.147+0000] {processor.py:161} INFO - Started process (PID=276) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:43:22.155+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:43:22.167+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:22.164+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:43:24.500+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:43:24.653+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:24.652+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:43:24.790+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:24.789+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:42:00+00:00, run_after=2026-02-28 06:43:00+00:00
+[2026-02-28T06:43:24.932+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 2.814 seconds
+[2026-02-28T06:43:55.718+0000] {processor.py:161} INFO - Started process (PID=288) to work on /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:43:55.731+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/crypto_pipeline.py for tasks to queue
+[2026-02-28T06:43:55.739+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:55.738+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:43:57.783+0000] {processor.py:840} INFO - DAG(s) 'crypto_pipeline' retrieved from /opt/airflow/dags/crypto_pipeline.py
+[2026-02-28T06:43:57.917+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:57.916+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:43:58.001+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:58.000+0000] {dag.py:3947} INFO - Setting next_dagrun for crypto_pipeline to 2026-02-28 06:42:00+00:00, run_after=2026-02-28 06:43:00+00:00
+[2026-02-28T06:43:58.095+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/crypto_pipeline.py took 2.418 seconds

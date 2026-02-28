@@ -1,0 +1,81 @@
+[2026-02-28T06:37:54.376+0000] {processor.py:161} INFO - Started process (PID=164) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:37:54.381+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:37:54.391+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:37:54.389+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:38:05.408+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:38:07.593+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:06.771+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:sales_etl_pipeline
+[2026-02-28T06:38:07.722+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.721+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:sales_etl_pipeline
+[2026-02-28T06:38:07.786+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.785+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:sales_etl_pipeline
+[2026-02-28T06:38:07.815+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.814+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:38:07.927+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:07.926+0000] {dag.py:3111} INFO - Creating ORM DAG for sales_etl_pipeline
+[2026-02-28T06:38:08.003+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:08.002+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:38:08.523+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 14.178 seconds
+[2026-02-28T06:38:39.544+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:38:39.549+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:38:39.580+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:39.578+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:38:43.090+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:38:43.310+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:43.308+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:38:43.524+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:38:43.524+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:38:43.647+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 4.222 seconds
+[2026-02-28T06:39:15.401+0000] {processor.py:161} INFO - Started process (PID=188) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:39:15.428+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:39:15.481+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:15.479+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:39:20.478+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:39:20.963+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:20.952+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:39:21.371+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:21.370+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:39:21.543+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 6.216 seconds
+[2026-02-28T06:39:52.305+0000] {processor.py:161} INFO - Started process (PID=200) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:39:52.322+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:39:52.373+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:52.367+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:39:55.485+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:39:55.698+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:55.694+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:39:55.840+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:39:55.839+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:39:56.015+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 3.802 seconds
+[2026-02-28T06:40:27.020+0000] {processor.py:161} INFO - Started process (PID=212) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:40:27.049+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:40:27.075+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:40:27.071+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:40:31.044+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:40:31.441+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:40:31.430+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:40:31.731+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:40:31.731+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:40:31.940+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 4.987 seconds
+[2026-02-28T06:41:02.551+0000] {processor.py:161} INFO - Started process (PID=224) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:41:02.563+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:41:02.581+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:02.579+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:41:05.897+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:41:06.141+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:06.135+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:41:06.339+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:06.338+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:41:06.457+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 3.961 seconds
+[2026-02-28T06:41:37.149+0000] {processor.py:161} INFO - Started process (PID=236) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:41:37.161+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:41:37.169+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:37.168+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:41:40.006+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:41:40.176+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:40.175+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:41:44.813+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:41:44.813+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:41:44.980+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 7.883 seconds
+[2026-02-28T06:42:15.524+0000] {processor.py:161} INFO - Started process (PID=248) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:42:15.528+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:42:15.548+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:15.547+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:42:17.749+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:42:17.936+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:17.935+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:42:18.086+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:18.085+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:42:18.220+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 2.735 seconds
+[2026-02-28T06:42:48.469+0000] {processor.py:161} INFO - Started process (PID=260) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:42:48.472+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:42:48.478+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:48.477+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:42:49.696+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:42:49.833+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:49.832+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:42:49.929+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:42:49.928+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:42:50.002+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 1.561 seconds
+[2026-02-28T06:43:21.107+0000] {processor.py:161} INFO - Started process (PID=272) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:43:21.112+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:43:21.119+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:21.118+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:43:23.286+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:43:23.493+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:23.492+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:43:23.727+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:23.712+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:43:23.868+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 2.796 seconds
+[2026-02-28T06:43:54.623+0000] {processor.py:161} INFO - Started process (PID=284) to work on /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:43:54.637+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sales_etl_pipeline.py for tasks to queue
+[2026-02-28T06:43:54.643+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:54.641+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:43:56.572+0000] {processor.py:840} INFO - DAG(s) 'sales_etl_pipeline' retrieved from /opt/airflow/dags/sales_etl_pipeline.py
+[2026-02-28T06:43:56.743+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:56.742+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-28T06:43:56.877+0000] {logging_mixin.py:188} INFO - [2026-02-28T06:43:56.876+0000] {dag.py:3947} INFO - Setting next_dagrun for sales_etl_pipeline to 2026-02-27 00:00:00+00:00, run_after=2026-02-28 00:00:00+00:00
+[2026-02-28T06:43:56.977+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sales_etl_pipeline.py took 2.381 seconds
