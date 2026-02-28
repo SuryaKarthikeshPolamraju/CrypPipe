@@ -8,7 +8,7 @@ from sqlalchemy import create_engine
 from sqlalchemy import text
 
 # ---------- EXTRACT ----------
-def extract_crypto():
+def extract_crypto(**kwargs):
     url = "https://api.coingecko.com/api/v3/coins/markets"
     params = {
         "vs_currency": "usd",
@@ -19,12 +19,13 @@ def extract_crypto():
     
     data = response.json()
 
-    context["ti"].xcom_push(key="crypto_data", value=data)
-
+    ti = kwargs["ti"]
+    ti.xcom_push(key="crypto_data", value=data)
 
 # ---------- LOAD ----------
-def load_crypto():
-    data = context["ti"].xcom_pull(
+def load_crypto(**kwargs):
+    ti = kwargs["ti"]
+    data = ti.xcom_pull(
         key="crypto_data",
         task_ids="extract"
     )
