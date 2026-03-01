@@ -104,7 +104,7 @@ default_args = {
 with DAG(
     dag_id="crypto_pipeline",
     start_date=datetime(2024, 1, 1),
-    schedule_interval="0 * * * *",   # runs every hour
+    schedule="@daily",   # runs every hour
     catchup=False,
     max_active_runs=1,
     default_args=default_args
