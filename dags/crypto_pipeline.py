@@ -69,7 +69,7 @@ def load_history(**kwargs):
     )
     
     engine = create_engine(
-        "postgresql+psycopg2://airflow:airflow@postgres/airflow"
+        "postgresql+psycopg2://postgres:postgres@airflow-postgresql/airflow"
     )
     
     insert_query = text("""
